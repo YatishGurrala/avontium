@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-headline: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  
+  --color-primary: #000000;
+  --color-primary-hover: #1a1a1a;
+  --color-accent: #eab308;
+  --color-accent-hover: #059669;
+  --color-offwhite: #f9fafb;
+  --color-ink: #151c27;
+  
+  --radius-2xl: 1rem; /* 16px */
+  --radius-xl: 0.75rem; /* 12px */
+  --radius-lg: 0.5rem; /* 8px */
+}
+
+:root {
+  --background: #f9fafb;
+  --foreground: #151c27;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Custom scrollbar matching premium theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Toast container positioning */
+.toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
